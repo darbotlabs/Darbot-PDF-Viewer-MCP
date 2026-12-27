@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Darbot PDF Viewer MCP — Documentation</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+      background: #000;
+      color: #f5f7f7;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-image: radial-gradient(circle, rgba(93, 255, 210, .16) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 72px 24px;
+    }
+    .panel {
+      padding: clamp(24px, 5vw, 56px);
+      background: rgba(0, 20, 18, .76);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 24px 90px rgba(0, 255, 204, .08);
+    }
+    .eyebrow, .label { color: #72f5d2; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { max-width: 760px; margin: 10px 0 18px; font-size: clamp(34px, 7vw, 72px); line-height: 1; }
+    h2 { margin-top: 42px; font-size: 22px; }
+    p { line-height: 1.65; color: #d8e0df; }
+    a { color: #72f5d2; }
+    .notice {
+      border-left: 3px solid #ffbf52;
+      padding: 12px 16px;
+      background: rgba(255, 191, 82, .08);
+      color: #ffe0a3;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { padding: 20px; background: rgba(0, 0, 0, .55); }
+    .card h3 { margin-top: 0; }
+    code { color: #fff; }
+    footer { margin-top: 40px; color: #8da09d; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <div class="eyebrow">Repository documentation</div>
+      <h1>Darbot PDF Viewer MCP</h1>
+      <p>Verified setup, architecture, workflows, internal tool APIs, configuration, and troubleshooting for the VS Code PDF extension.</p>
+      <p class="notice"><strong>Markdown fallback preview.</strong> This is a hand-authored static landing page because the repository has no documentation renderer. It is not a generated site or an active GitHub Pages deployment.</p>
+
+      <h2>Start here</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="label">01 / install</span>
+          <h3>Quick start</h3>
+          <p>Install VS Code ^1.104.0, add the extension, and open a PDF file.</p>
+        </article>
+        <article class="card">
+          <span class="label">02 / develop</span>
+          <h3>Build locally</h3>
+          <p><code>npm install</code>, <code>npm run compile</code>, then <code>npm run lint</code>.</p>
+        </article>
+        <article class="card">
+          <span class="label">03 / process</span>
+          <h3>PDF workflows</h3>
+          <p>Extract, search, analyze, summarize, and convert through 13 VS Code commands and 14 internal tools.</p>
+        </article>
+      </div>
+
+      <h2>Documentation</h2>
+      <p><a href="README.md">Open the complete Markdown documentation →</a></p>
+      <p><a href="../README.md">Return to the repository README →</a></p>
+      <p><a href="https://github.com/darbotlabs/Darbot-PDF-Viewer-MCP">View the source repository →</a></p>
+
+      <footer>
+        Source evidence and revision: <code>d8d186cd2319280ed5ee340b3515ee0e10c8e8c8</code>.<br>
+        No Pages settings or repository visibility are changed by this preview.
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
