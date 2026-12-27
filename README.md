@@ -20,6 +20,11 @@
 
 A powerful PDF viewer extension for VSCode with Edge WebView2 integration and MCP (Model Context Protocol) support for AI-powered document interaction.
 
+## Documentation
+
+- [Documentation home](docs/README.md) — verified setup, quick start, architecture, workflows, configuration, troubleshooting, and source evidence.
+- [Static docs preview](docs/index.html) — a dependency-free browser preview of the Markdown documentation landing page.
+
 ## 🚀 Latest Enhancements
 
 This release implements comprehensive PDF processing capabilities that significantly expand the app's functionality beyond basic viewing:
